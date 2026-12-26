@@ -22,7 +22,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "dependencies": {
     "@prisma/client": "^6.2.1",
@@ -33,9 +33,9 @@
     "@remix-run/serve": "^2.17.5",
     "@shopify/app-bridge-react": "^4.2.11",
     "@shopify/polaris": "^12.0.0",
-    "@shopify/shopify-api": "^13.1.0",
-    "@shopify/shopify-app-remix": "^4.2.1",
-    "@shopify/shopify-app-session-storage-prisma": "^9.0.1",
+    "@shopify/shopify-api": "15.1.5",
+    "@shopify/shopify-app-remix": "6.0.9",
+    "@shopify/shopify-app-session-storage-prisma": "11.0.7",
     "isbot": "^5.1.42",
     "prisma": "^6.2.1",
     "react": "^18.2.0",
